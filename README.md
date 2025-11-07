@@ -4,7 +4,7 @@ Projet final - Formation Data Analyst - Détection de fraudes par carte bancaire
 ## Objectif 
 Analyser et détecter les transactions frauduleuses dans les paiements par carte bancaire afin de réduire les pertes financières et d’améliorer la sécurité sans dégrader l’expérience client.
 
-##Technologies
+## Technologies
 - SQL (MySQL)
 - Excel
 - Python (Pandas,Numpy, Scikit-learn, Matplotlib, Seaborn)
