@@ -1,4 +1,4 @@
-# projet-final
+# Projet DATA
 Projet final - Formation Data Analyst - Détection de fraudes par carte bancaire
 
 ## Objectif 
